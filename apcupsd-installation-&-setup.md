@@ -1,3 +1,5 @@
+This script is nothing if you haven't installed acpupsd, so let's do that right now...
+
 # Install and configure apcupsd
 
 ```
