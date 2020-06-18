@@ -37,6 +37,7 @@ broker_password = <your MQTT broker password>
 client_name     = <name this service will expose itself to the MQTT broker as>
 root_topic      = <root topic for publishing messages under>
 ```
+... the top 3 are super-important you get right, the bottom 2 you can pretty much stick anything in and it'll work ... maybe ... no promises ;)
 
 
 3. [Running apcups-mqtt](https://github.com/JamieTemple/apcups-mqtt/wiki/Running-apcups-mqtt)
