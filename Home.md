@@ -2,9 +2,17 @@ apcups-mqtt is a small python script that implements an MQTT client, capable of 
 
 It's been built primarily to make it super-easy for me to integrate UPS data into my OpenHAB implementation, but I guess it could be useful for anyone wanting UPS data via MQTT.
 
+Before we go any further, let's be super-clear **If you don't have an APC UPS, THIS IS NOT FOR YOU** - so you can stop reading right now - seriously - go away - try [this](https://news.ycombinator.com/).
+
+Still here? Good. So the first thing you'll need to do is plug that UPS into the PC we're going to install things on. ... Go ahead - grab the cable that came with it, stick one end in your UPS, and the other into the PC (although these instructions also work fine on little things too - I'm also running this on an old RPi2).
+
+Connected? Good. Next you will need to install the `apcupsd` software on the computer. This is the 'clever' bit that chats to the UPS and provides us with the data we need. If you haven't done this already - go do it now ... (I'll wait...)
+
+If you're looking for me to tell you how to install `apcupsd`, then you're out of luck - I'm no big fan of writing documentation, and [this guy](https://www.cyberciti.biz/faq/debian-ubuntu-centos-rhel-install-apcups/) has done a pretty splendid job already - go talk to him ;)
+
+
 If you're just getting started, then you should read the following topics in order:
 
-1. [apcupsd installation & setup](https://github.com/JamieTemple/apcups-mqtt/wiki/apcupsd-installation-&-setup)
 2. [Configuration](https://github.com/JamieTemple/apcups-mqtt/wiki/Configuration)
 3. [Running apcups-mqtt](https://github.com/JamieTemple/apcups-mqtt/wiki/Running-apcups-mqtt)
 4. [OpenHAB configuration](https://github.com/JamieTemple/apcups-mqtt/wiki/OpenHAB-configuration)
