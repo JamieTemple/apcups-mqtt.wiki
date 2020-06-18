@@ -48,5 +48,5 @@ root_topic      = <root topic for publishing messages under>
 
 **Step 4**
 
-3. [Running apcups-mqtt](https://github.com/JamieTemple/apcups-mqtt/wiki/Running-apcups-mqtt)
-4. [OpenHAB configuration](https://github.com/JamieTemple/apcups-mqtt/wiki/OpenHAB-configuration)
+4. [Running apcups-mqtt](https://github.com/JamieTemple/apcups-mqtt/wiki/Running-apcups-mqtt)
+5. [OpenHAB configuration](https://github.com/JamieTemple/apcups-mqtt/wiki/OpenHAB-configuration)
