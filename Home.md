@@ -16,9 +16,11 @@ All done? Good. Now go ahead and run the `apcaccess` command. If everything is a
 
 
 **Step 2**
+
 I'm working on the assumption that you've already cloned this repo somewhere on the computer that we've installed things on. If you haven't downloaded things yet, then the next part will get tricky - so go do some cloning ;)
 
 **Step 3**
+
 OK - so by this point, we've got a UPS plugged into the computer, `apcupsd` running fine, and you've fetched my little script ... before you can run things however, you're going to need to configure it to talk nicely to your MQTT broker, so let's do that now... spin up your favourite text editor, and open the `apcups-mqtt.ini` file - right now, it should look like this:
 
 ```
