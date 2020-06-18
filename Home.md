@@ -10,7 +10,7 @@ Connected? Good. Next you will need to install the `apcupsd` software on the com
 
 If you're looking for me to tell you how to install `apcupsd`, then you're out of luck - I'm no big fan of writing documentation, and [this guy](https://www.cyberciti.biz/faq/debian-ubuntu-centos-rhel-install-apcups/) has done a pretty splendid job already - go talk to him ;)   (TL;DR version - `apt-get install apcupsd` then update `/etc/apcupsd/apcupsd.conf`.)
 
-
+All done? Good. Now go ahead and run the `apcaccess` command. If everything is as it should be, then that's going to show us a list of parameters that `apcupsd` has grabbed from our UPS - that the good stuff that this little script needs to do it's thing.
 
 
 If you're just getting started, then you should read the following topics in order:
