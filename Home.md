@@ -4,7 +4,7 @@ It's been built primarily to make it super-easy for me to integrate UPS data int
 
 Before we go any further, let's be super-clear **If you don't have an APC UPS, THIS IS NOT FOR YOU** - so you can stop reading right now - seriously - go away - try [this](https://news.ycombinator.com/).
 
-Still here? Good. So the first thing you'll need to do is plug that UPS into the PC we're going to install things on. ... Go ahead - grab the cable that came with it, stick one end in your UPS, and the other into the PC (although these instructions also work fine on little things too - I'm also running this on an old RPi2).
+Still here? Good. So the first thing you'll need to do is plug that UPS into the computer we're going to install things on. ... Go ahead - grab the cable that came with it, stick one end in your UPS, and the other into the computer - be gentle. (These instructions also work fine on little things too - I'm also running this on an old RPi2).
 
 Connected? Good. Next you will need to install the `apcupsd` software on the computer. This is the 'clever' bit that chats to the UPS and provides us with the data we need. If you haven't done this already - go do it now ... (I'll wait...)
 
