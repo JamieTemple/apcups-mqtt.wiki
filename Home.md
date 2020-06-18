@@ -8,7 +8,9 @@ Still here? Good. So the first thing you'll need to do is plug that UPS into the
 
 Connected? Good. Next you will need to install the `apcupsd` software on the computer. This is the 'clever' bit that chats to the UPS and provides us with the data we need. If you haven't done this already - go do it now ... (I'll wait...)
 
-If you're looking for me to tell you how to install `apcupsd`, then you're out of luck - I'm no big fan of writing documentation, and [this guy](https://www.cyberciti.biz/faq/debian-ubuntu-centos-rhel-install-apcups/) has done a pretty splendid job already - go talk to him ;)
+If you're looking for me to tell you how to install `apcupsd`, then you're out of luck - I'm no big fan of writing documentation, and [this guy](https://www.cyberciti.biz/faq/debian-ubuntu-centos-rhel-install-apcups/) has done a pretty splendid job already - go talk to him ;)   (TL;DR version - `apt-get install apcupsd` then update `/etc/apcupsd/apcupsd.conf`.)
+
+
 
 
 If you're just getting started, then you should read the following topics in order:
