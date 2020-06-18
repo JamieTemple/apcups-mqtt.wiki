@@ -27,8 +27,17 @@ root_topic      =
 
 ... you need to fill in these details - don't expect me to help you - you said you knew what you're doing, right?
 
+... OK ... so for the noobs out there ...
+
+```
+[mqtt]
+broker_address  = <your MQTT broker address>
+broker_username = <your MQTT broker user name>
+broker_password = <your MQTT broker password>
+client_name     = <name this service will expose itself to the MQTT broker as>
+root_topic      = <root topic for publishing messages under>
+```
 
 
-2. [Configuration](https://github.com/JamieTemple/apcups-mqtt/wiki/Configuration)
 3. [Running apcups-mqtt](https://github.com/JamieTemple/apcups-mqtt/wiki/Running-apcups-mqtt)
 4. [OpenHAB configuration](https://github.com/JamieTemple/apcups-mqtt/wiki/OpenHAB-configuration)
