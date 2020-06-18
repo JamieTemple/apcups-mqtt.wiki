@@ -17,7 +17,7 @@ All done? Good. Now go ahead and run the `apcaccess` command. If everything is a
 
 **Step 2**
 
-I'm working on the assumption that you've already cloned this repo somewhere on the computer that we've installed things on. If you haven't dome that already, then the next part is going to be tricky - so go do some cloning ;)
+I'm working on the assumption that you've already cloned this repo somewhere on the computer that we've installed things on. If you haven't done that already, then the next part is going to be tricky - so go do some cloning ;)
 
 **Step 3**
 
