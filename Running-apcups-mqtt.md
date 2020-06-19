@@ -72,3 +72,8 @@ Jun 18 18:19:37 scooby python3[3849965]: INFO:root:Updating param timeleft from 
 Jun 18 18:19:37 scooby python3[3849965]: INFO:root:Updating param battv from 27.1 to 27.2
 Jun 18 18:19:37 scooby python3[3849965]: INFO:root:Updating param end apc from 2020-06-18T18:19:27+0100 to 2020-06-18T18:19:37+0100
 ```
+
+
+## Useful links for running in docker:
+
+https://github.com/remonlam/docker-apcupsd
