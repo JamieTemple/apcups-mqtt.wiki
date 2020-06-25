@@ -32,6 +32,8 @@ client_name     =
 root_topic      = 
 ```
 
+Sorry, but this script currently only supports username/password authentication with your MQTT broker for now :(
+
 ... you need to fill in these details - don't expect me to help you - you said you knew what you're doing, right?
 
 ... OK ... so for the noobs out there ...
@@ -42,7 +44,7 @@ broker_address  = <your MQTT broker address>
 broker_username = <your MQTT broker user name>
 broker_password = <your MQTT broker password>
 client_name     = <name this service will expose itself to the MQTT broker as>
-root_topic      = <root topic for publishing messages under>
+root_topic      = <root topic for publishing messages under - e.g. 'myups'>
 ```
 ... the top 3 are super-important you get right, the bottom 2 you can pretty much stick anything in and it'll work ... maybe ... no promises ;)
 
